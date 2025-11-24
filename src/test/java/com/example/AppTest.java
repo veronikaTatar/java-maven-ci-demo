@@ -18,4 +18,10 @@ class AppTest {
     void testGreet() {
         assertEquals("Hello, World!", App.greet("World"));
     }
+
+    @Test
+    void testUpdateProfile() {
+        assertTrue(App.updateProfile("user", "test@email.com", null).contains("updated"));
+        assertTrue(App.updateProfile("user", "", null).contains("Error"));
+    }
 }
