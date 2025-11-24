@@ -29,7 +29,9 @@ public class App {
     if ("admin".equals(username) && "12345".equals(password)) {
       return "Login successful for user: " + username;
     } else {
-      return "Login failed: invalid credentials";
+      return "Login failed";
     }
   }
+
+
 }

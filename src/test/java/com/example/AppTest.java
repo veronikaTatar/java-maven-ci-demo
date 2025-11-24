@@ -18,4 +18,12 @@ class AppTest {
     void testGreet() {
         assertEquals("Hello, World!", App.greet("World"));
     }
+
+    @Test
+    void testCheckPasswordStrength() {
+        assertEquals("Password too weak: must be at least 8 characters",
+                App.checkPasswordStrength("123"));
+        assertEquals("Password strength: Strong",
+                App.checkPasswordStrength("Admin123"));
+    }
 }
