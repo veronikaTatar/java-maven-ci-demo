@@ -1,6 +1,7 @@
 // src/main/java/com/example/App.java
 package com.example;
-
+import java.util.HashMap;
+import java.util.Map;
 /**
  * Простейшее Java-приложение, которое демонстрирует бизнес-метод greet()
  * и точку входа main(). Этот класс попадёт в исполняемый JAR.
